@@ -119,3 +119,4 @@ Sonrasında SonarQube ekran görüntüsünü teslim zipinize ekleyin.
 - Uygulama yerel makinede çalışacak şekilde tasarlanmıştır.
 - Demo kullanıcıda Wordle ve Word Chain gösterebilmek için 5 kelime öğrenilmiş olarak gelir.
 - Kendi hesabınızla tüm modüller boş veri tabanından da kullanılabilir.
+# kelime-ezberleme-projesi
