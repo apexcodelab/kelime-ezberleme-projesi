@@ -2,6 +2,12 @@
 
 Bu proje, dönem projesindeki kullanıcı hikâyelerine göre **tek kişi tarafından geliştirilmeye uygun** olacak şekilde hazırlanmış bir web uygulamasıdır.
 
+## Öğrenci Bilgileri
+
+- Ad Soyad: Mustafa Ünal
+- Öğrenci Numarası: 212803013
+- Ekip Durumu: Tek kişi
+
 ## Teknoloji
 
 - Python 3.10+

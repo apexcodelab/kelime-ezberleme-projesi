@@ -377,7 +377,7 @@ def layout(title: str, body: str, user: Optional[sqlite3.Row] = None, message: s
 {msg}
 {body}
 </main>
-<footer class="footer">Python standart kütüphanesi + SQLite ile hazırlanmıştır.</footer>
+<footer class="footer">Mustafa Ünal - 212803013 | Python standart kütüphanesi + SQLite ile hazırlanmıştır.</footer>
 </body>
 </html>"""
 

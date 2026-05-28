@@ -5,7 +5,7 @@
 - [ ] En az 2 commit
 - [ ] Scrum/Trello ekran görüntüsü
 - [ ] SonarQube ekran görüntüsü
-- [ ] Öğrenci adı ve numarası
-- [ ] Öğrenci beyanı
-- [ ] README.md
-- [ ] Tüm proje tek zip dosyası
+- [x] Öğrenci adı ve numarası: Mustafa Ünal / 212803013
+- [x] Öğrenci beyanı
+- [x] README.md
+- [x] Tüm proje tek zip dosyası
