@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" fill="#f8fafc"/>
+<text x="40" y="58" font-family="Arial" font-size="34" font-weight="700" fill="#0f172a">Scrum Table - Kelime Ezberleme Projesi</text>
+<g font-family="Arial">
+  <rect x="40" y="100" width="260" height="540" rx="20" fill="#dbeafe"/>
+  <rect x="330" y="100" width="260" height="540" rx="20" fill="#e0e7ff"/>
+  <rect x="620" y="100" width="260" height="540" rx="20" fill="#fef3c7"/>
+  <rect x="910" y="100" width="250" height="540" rx="20" fill="#dcfce7"/>
+  <text x="70" y="150" font-size="24" font-weight="700" fill="#1e3a8a">Product Backlog</text>
+  <text x="360" y="150" font-size="24" font-weight="700" fill="#3730a3">Sprint Backlog</text>
+  <text x="650" y="150" font-size="24" font-weight="700" fill="#92400e">In Progress</text>
+  <text x="940" y="150" font-size="24" font-weight="700" fill="#166534">Done</text>
+  <g font-size="18" fill="#0f172a">
+    <text x="70" y="205">• Kayıt / giriş</text><text x="70" y="245">• Kelime ekleme</text><text x="70" y="285">• Sınav algoritması</text><text x="70" y="325">• Analiz raporu</text><text x="70" y="365">• Wordle</text><text x="70" y="405">• Word Chain</text>
+    <text x="360" y="205">• SQLite tabloları</text><text x="360" y="245">• UI ekranları</text><text x="360" y="285">• Rapor yüzdeleri</text><text x="360" y="325">• README</text>
+    <text x="650" y="205">• Video çekimi</text><text x="650" y="245">• GitHub yükleme</text><text x="650" y="285">• SonarQube analizi</text>
+    <text x="940" y="205">• Çalışan uygulama</text><text x="940" y="245">• Demo kullanıcı</text><text x="940" y="285">• Öğrenci beyanı</text><text x="940" y="325">• Teslim listesi</text>
+  </g>
+</g>
+</svg>
